@@ -1,0 +1,35 @@
+{
+  "https://www.va.gov/disability/": [
+    "US Veteran",
+    "Disabled"
+  ],
+  "https://www.va.gov/disability/eligibility/": [
+    "US Veteran",
+    "Disabled"
+  ],
+  "https://www.pge.com/en/account/billing-and-assistance/financial-assistance/california-alternate-rates-for-energy-program.html": [
+    "Age",
+    "Disabled",
+    "Blind",
+    "Pregnant or recently pregnant (last 6 months)",
+    "Breastfeeding a child under 1 year old"
+  ],
+  "https://www.californialifeline.com/en/eligibility_requirements": [
+    "Age",
+    "US Veteran",
+    "Disabled",
+    "Blind",
+    "Pregnant or recently pregnant (last 6 months)",
+    "Breastfeeding a child under 1 year old"
+  ],
+  "https://www.va.gov/pension/eligibility/": [
+    "Age",
+    "US Veteran",
+    "Disabled"
+  ],
+  "https://www.ssa.gov/ssi": [
+    "Age",
+    "Disabled",
+    "Blind"
+  ]
+}
